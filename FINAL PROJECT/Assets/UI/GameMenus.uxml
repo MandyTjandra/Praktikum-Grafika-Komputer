@@ -1,0 +1,85 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/GameMenus.uss" />
+    <ui:VisualElement name="screen-root" class="screen-root">
+
+        <!-- START MENU (Fallback) -->
+        <ui:VisualElement name="start-menu" class="menu-overlay" style="display: none;">
+            <ui:VisualElement class="menu-card">
+                <ui:Label text="AETHER WING" class="title" />
+                <ui:Label text="3D FUTURISTIC AIR COMBAT" class="subtitle" />
+                <ui:VisualElement class="divider" />
+                <ui:Label text="FLIGHT CONTROLS:&#10;W / S : Pitch Down / Up   |   A / D : Roll Left / Right&#10;Q / E : Yaw Left / Right   |   Shift : Boost   |   Ctrl : Brake&#10;LMB : Fire   |   RMB : Aim   |   1 : Laser   |   2 : Missile&#10;R : Reload   |   ESC / P : Pause" class="info-text" />
+                <ui:Label text="WARNING: Stay inside the combat zone boundary!" class="warning-note" />
+                <ui:Button name="btn-start" text="START MISSION" class="btn-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- PAUSE MENU -->
+        <ui:VisualElement name="pause-menu" class="menu-overlay" style="display: none;">
+            <ui:VisualElement class="menu-card">
+                <ui:Label text="PAUSED" class="title" />
+                <ui:Label text="Press ESC or P to resume" class="subtitle" />
+                <ui:VisualElement class="divider" />
+
+                <ui:VisualElement name="pause-main" class="panel-section">
+                    <ui:Button name="btn-resume" text="RESUME" class="btn-primary" />
+
+                    <ui:VisualElement class="btn-row">
+                        <ui:Button name="btn-cycle-camera" text="CAMERA: Third-Person" class="btn-secondary btn-cam-wide" />
+                        <ui:Button name="btn-reset-camera" text="RESET" class="btn-secondary btn-cam-reset" />
+                    </ui:VisualElement>
+
+                    <ui:Button name="btn-toggle-postfx" text="POST-PROCESSING: ON" class="btn-secondary" />
+                    <ui:Button name="btn-toggle-hangar-time" text="SWITCH TO NIGHT HANGAR" class="btn-secondary" style="display: none;" />
+
+                    <ui:VisualElement class="btn-row">
+                        <ui:Button name="btn-pause-settings" text="SETTINGS" class="btn-secondary btn-half" />
+                        <ui:Button name="btn-pause-controls" text="CONTROLS" class="btn-secondary btn-half" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="btn-row" style="margin-bottom: 0px;">
+                        <ui:Button name="btn-restart" text="RESTART" class="btn-secondary btn-half" />
+                        <ui:Button name="btn-main-menu" text="MAIN MENU" class="btn-secondary btn-half" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="pause-settings" class="panel-section" style="display: none;">
+                    <ui:Slider name="pause-slider-master" label="Master Volume" low-value="0" high-value="1" value="1" class="setting-slider" />
+                    <ui:Slider name="pause-slider-bgm" label="Music (BGM)" low-value="0" high-value="1" value="0.35" class="setting-slider" />
+                    <ui:Slider name="pause-slider-sfx" label="Sound Effects" low-value="0" high-value="1" value="0.8" class="setting-slider" />
+                    <ui:Slider name="pause-slider-sens" label="Mouse Sensitivity" low-value="0.25" high-value="2.5" value="1" class="setting-slider" />
+                    <ui:Toggle name="pause-toggle-invert" label="Invert Pitch (W/S)" class="setting-toggle" />
+                    <ui:Button name="btn-pause-settings-back" text="BACK" class="btn-primary" style="margin-bottom: 0px;" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="pause-controls" class="panel-section" style="display: none;">
+                    <ui:VisualElement name="controls-flight-group" style="width: 100%;">
+                        <ui:Label text="COMBAT FLIGHT" class="controls-group-title" />
+                        <ui:Label text="W/S: Pitch   |   A/D: Roll   |   Q/E: Yaw&#10;Shift: Boost   |   Ctrl: Brake   |   Hold C + Mouse: Look&#10;LMB: Fire   |   RMB: Aim   |   1/2: Weapon   |   R: Reload" class="info-text" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="controls-hangar-group" style="width: 100%;">
+                        <ui:Label text="HANGAR (FIRST-PERSON)" class="controls-group-title" />
+                        <ui:Label text="WASD: Walk   |   Shift: Sprint   |   Space: Jump&#10;Mouse: Look Around   |   F: Interact with Objects" class="info-text" />
+                    </ui:VisualElement>
+                    <ui:Label text="CAMERA &amp; VISUALS" class="controls-group-title" />
+                    <ui:Label text="V: Switch Camera   |   B: Toggle Post-Processing" class="info-text" style="margin-bottom: 18px;" />
+                    <ui:Button name="btn-pause-controls-back" text="BACK" class="btn-primary" style="margin-bottom: 0px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- GAME OVER MENU -->
+        <ui:VisualElement name="gameover-menu" class="menu-overlay" style="display: none;">
+            <ui:VisualElement class="menu-card menu-card-danger">
+                <ui:Label text="MISSION FAILED" class="title title-danger" />
+                <ui:Label name="gameover-reason" text="SHIP DESTROYED" class="subtitle subtitle-danger" />
+                <ui:VisualElement class="divider" />
+                <ui:Label name="gameover-stats" text="FINAL SCORE: 0" class="stats-text" />
+                <ui:Label name="gameover-best" text="" class="subtitle" />
+                <ui:Button name="btn-retry" text="RETRY" class="btn-primary" />
+                <ui:Button name="btn-gameover-menu" text="MAIN MENU" class="btn-secondary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,43 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/MainMenu.uss" />
+    <ui:VisualElement name="main-root" class="main-root">
+
+        <ui:VisualElement name="left-sidebar" class="sidebar">
+            <ui:VisualElement class="brand-block">
+                <ui:Label text="SECTOR // 09" class="eyebrow" />
+                <ui:Label text="AETHER" class="game-title" />
+                <ui:Label text="WING" class="game-title-accent" />
+                <ui:Label text="3D FUTURISTIC AIR COMBAT" class="tagline" />
+                <ui:Label name="best-record-label" text="" class="record-badge" style="display: none;" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="home-buttons" class="button-stack">
+                <ui:Button name="btn-start" text="START" class="menu-btn menu-btn-primary" />
+                <ui:VisualElement class="hangar-row">
+                    <ui:Button name="btn-hangar" text="HANGAR (DAY)" class="menu-btn menu-btn-hangar-day" />
+                    <ui:Button name="btn-hangar-night" text="NIGHT" class="menu-btn menu-btn-hangar-night" />
+                </ui:VisualElement>
+                <ui:Button name="btn-setting" text="SETTINGS" class="menu-btn" />
+                <ui:Button name="btn-exit" text="EXIT" class="menu-btn menu-btn-exit" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="settings-panel" class="settings-panel" style="display: none;">
+                <ui:Label text="SETTINGS" class="settings-title" />
+
+                <ui:Slider name="slider-master" label="Master Volume" low-value="0" high-value="1" value="1" class="setting-slider" />
+                <ui:Slider name="slider-bgm" label="Music (BGM)" low-value="0" high-value="1" value="0.35" class="setting-slider" />
+                <ui:Slider name="slider-sfx" label="Sound Effects (SFX)" low-value="0" high-value="1" value="0.8" class="setting-slider" />
+                <ui:Slider name="slider-sens" label="Mouse Sensitivity" low-value="0.25" high-value="2.5" value="1" class="setting-slider" />
+                <ui:Toggle name="toggle-invert-pitch" label="Invert Pitch (W/S)" class="setting-toggle" />
+
+                <ui:Button name="btn-settings-back" text="BACK" class="menu-btn menu-btn-primary" style="margin-top: 16px;" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="footer-controls">
+                <ui:Label text="FLIGHT: WASD / QE • Hold C + Mouse Look • V Camera • B PostFX" class="footer-text" />
+                <ui:Label text="HANGAR: WASD Walk • Space Jump • F Interact • ESC Pause" class="footer-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

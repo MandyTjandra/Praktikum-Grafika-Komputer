@@ -1,0 +1,180 @@
+.main-root {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+
+.sidebar {
+    width: 460px;
+    padding: 50px 44px 36px 50px;
+    background-color: rgba(5, 11, 24, 0.8);
+    border-right-width: 2px;
+    border-right-color: rgba(56, 224, 255, 0.42);
+    justify-content: space-between;
+}
+
+.brand-block {
+    margin-bottom: 22px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: rgb(255, 178, 72);
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+}
+
+.game-title {
+    font-size: 42px;
+    -unity-font-style: bold;
+    color: rgb(240, 248, 255);
+    letter-spacing: 3px;
+    margin-bottom: -6px;
+}
+
+.game-title-accent {
+    font-size: 42px;
+    -unity-font-style: bold;
+    color: rgb(56, 224, 255);
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: rgb(165, 195, 225);
+}
+
+.record-badge {
+    margin-top: 12px;
+    padding: 6px 10px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    -unity-font-style: bold;
+    color: rgb(255, 215, 105);
+    background-color: rgba(255, 185, 65, 0.12);
+    border-left-width: 3px;
+    border-left-color: rgb(255, 195, 75);
+    border-radius: 3px;
+}
+
+.hangar-row {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 13px;
+}
+
+.menu-btn-hangar-day {
+    flex-grow: 1;
+    margin-right: 10px;
+    margin-bottom: 0px;
+}
+
+.menu-btn-hangar-night {
+    width: 118px;
+    padding-left: 0px;
+    -unity-text-align: middle-center;
+    margin-bottom: 0px;
+    border-left-color: rgb(155, 128, 255);
+    border-color: rgba(155, 128, 255, 0.55);
+    color: rgb(212, 205, 255);
+}
+
+.menu-btn-hangar-night:hover {
+    background-color: rgba(58, 42, 118, 0.94);
+    color: rgb(255, 255, 255);
+}
+
+.button-stack {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.menu-btn {
+    height: 50px;
+    margin-bottom: 13px;
+    padding-left: 20px;
+    font-size: 16px;
+    letter-spacing: 2.5px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    color: rgb(220, 238, 252);
+    background-color: rgba(18, 34, 62, 0.86);
+    border-width: 1px;
+    border-left-width: 4px;
+    border-color: rgba(56, 224, 255, 0.45);
+    border-left-color: rgb(56, 224, 255);
+    border-radius: 4px;
+}
+
+.menu-btn:hover {
+    background-color: rgba(34, 68, 114, 0.96);
+    color: rgb(255, 255, 255);
+}
+
+.menu-btn-primary {
+    background-color: rgba(32, 185, 225, 0.92);
+    color: rgb(6, 14, 26);
+    border-color: rgb(140, 245, 255);
+    border-left-color: rgb(255, 255, 255);
+}
+
+.menu-btn-primary:hover {
+    background-color: rgb(110, 238, 255);
+    color: rgb(4, 10, 20);
+}
+
+.menu-btn-exit {
+    border-left-color: rgb(255, 85, 85);
+    border-color: rgba(255, 85, 85, 0.45);
+}
+
+.menu-btn-exit:hover {
+    background-color: rgba(135, 32, 42, 0.94);
+}
+
+.settings-panel {
+    padding: 18px;
+    background-color: rgba(10, 22, 44, 0.9);
+    border-width: 1px;
+    border-color: rgba(56, 224, 255, 0.45);
+    border-radius: 6px;
+}
+
+.settings-title {
+    font-size: 17px;
+    letter-spacing: 3px;
+    -unity-font-style: bold;
+    color: rgb(56, 224, 255);
+    margin-bottom: 12px;
+}
+
+.setting-slider {
+    margin-bottom: 11px;
+    color: rgb(225, 238, 250);
+    font-size: 13px;
+}
+
+.setting-toggle {
+    margin-top: 6px;
+    color: rgb(225, 238, 250);
+    font-size: 13px;
+}
+
+.footer-controls {
+    border-top-width: 1px;
+    border-top-color: rgba(56, 224, 255, 0.25);
+    padding-top: 12px;
+}
+
+.footer-text {
+    font-size: 11px;
+    color: rgb(155, 182, 212);
+    margin-bottom: 4px;
+    white-space: normal;
+}
