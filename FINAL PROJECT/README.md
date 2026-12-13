@@ -97,7 +97,7 @@ Aset prosedural yang tercatat di proyek mencakup model misil, planet, asteroid, 
 | **Striker** dan **Executioner** | Draf mencatat keduanya berasal dari paket Quaternius berlisensi CC0. Konfirmasi bahwa kedua model disertakan dalam versi akhir. [Ultimate Spaceships Pack](https://quaternius.com/packs/ultimatespaceships.html) |
 | `Skybox_DeepSpaceNebula.png`, `BGM.mp3`, `Laser.wav`, dan `Die.wav` | Nama pembuat, sumber asli, dan lisensi perlu dilengkapi berdasarkan berkas sumber masing-masing. |
 
-## 8. Screenshot pendukung dan video demo
+## 7. Screenshot pendukung dan video demo
 
 | Bukti | Gambar yang perlu disertakan |
 |---|---|
