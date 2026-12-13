@@ -86,28 +86,7 @@ Urutan scene build adalah `MainMenu`, `SampleScene`, `OrbitalHangar`, dan `Orbit
 
 Interaksi hanggar menggunakan tombol `F`. Pemain dapat menyalakan dan mematikan **Floodlights**, membuka atau menutup **Blast Door**, memeriksa dan mengganti warna **Aether Energy Crystal**, serta menggunakan **Parked Starfighter** untuk masuk ke mode combat.
 
-## 6. Performa sebelum dan sesudah optimasi
-
-Profil URP proyek membedakan pengaturan bayangan PC dan Mobile. Aset PC mencatat jarak bayangan **120 m** dan **4 cascade**, sedangkan aset Mobile mencatat **50 m** dan **1 cascade**. Nilai ini menjelaskan perbedaan konfigurasi kedua profil. Dampaknya terhadap frame time dan FPS perlu diukur dalam pengujian terkontrol.
-
-Draf awal mencatat audit pascaoptimasi untuk `OrbitalHangar.unity` pada 12 Desember 2026. Angka berikut merupakan catatan audit dari draf. Log audit tersebut perlu disertakan sebagai bukti agar hasilnya dapat diperiksa.
-
-| Metrik audit | Sebelum optimasi | Sesudah optimasi, menurut draf |
-|---|---:|---:|
-| Renderer dengan material yang dikonfigurasi untuk GPU instancing | Belum tercatat | 39 |
-| LODGroup aktif | Belum tercatat | 4 |
-| Renderer yang memproyeksikan bayangan | Belum tercatat | 153 dari 158 |
-| Total vertex dan triangle mesh sebelum batching | Belum tercatat | 68.627 vertex / 107.472 triangle |
-
-Untuk pengukuran, ambil dua rekaman Unity Profiler pada versi sebelum dan sesudah optimasi. Gunakan perangkat, resolusi, profil kualitas, scene, jalur kamera, dan durasi sampel yang sama. Catat metrik berikut dan lampirkan bukti dari kedua rekaman.
-
-| Metrik pengukuran | Sebelum | Sesudah |
-|---|---|---|
-| FPS rata-rata | Belum diukur | Belum diukur |
-| Frame time rata-rata (ms) | Belum diukur | Belum diukur |
-| Batches | Belum diukur | Belum diukur |
-
-## 7. Sumber dan lisensi aset
+## 6. Sumber dan lisensi aset
 
 Aset prosedural yang tercatat di proyek mencakup model misil, planet, asteroid, gerbang, stasiun, dan debris, serta tekstur PBR, shader atmosfer dan portal, dan SFX di `Assets/Sounds/SFX/` yang dihasilkan melalui `MajesticAudioSynth.cs`.
 
@@ -122,9 +101,8 @@ Aset prosedural yang tercatat di proyek mencakup model misil, planet, asteroid, 
 
 | Bukti | Gambar yang perlu disertakan |
 |---|---|
-| Tampilan scene | Space Combat, Orbital Hangar Day, dan Orbital Hangar Night. Gunakan sudut kamera yang sama untuk perbandingan Day dan Night. |
-| Shader Graph | Tampilan node graph dan hasil shader pada objek di scene. |
-| Profiling | Tangkapan Unity Profiler sebelum dan sesudah optimasi, dengan metrik yang terbaca. |
+| Tampilan Gameplay Utama | <img width="1762" height="991" alt="image" src="https://github.com/user-attachments/assets/a6085630-0b26-46ec-81e5-89ddee798a06" /> |
+| Hangar | <img width="1762" height="991" alt="image" src="https://github.com/user-attachments/assets/f1d5e0da-c788-4498-b9d6-da64185d7925" /> |
+| Combat | <img width="1762" height="991" alt="image" src="https://github.com/user-attachments/assets/8274e327-1dea-4bb4-97db-0d1f7db52a80" /> |
 
-Video demo berdurasi **3–5 menit** memperlihatkan eksplorasi hanggar, interaksi objek, perbandingan pencahayaan Day dan Night, cara kerja shader, VFX saat combat, serta hasil profiling sebelum dan sesudah optimasi. Saat mengumpulkan melalui Moodle, sertakan identitas kedua anggota, tautan GitHub, tautan build, dan tautan video. Kedua anggota menjelaskan kontribusinya saat demonstrasi langsung.
 
