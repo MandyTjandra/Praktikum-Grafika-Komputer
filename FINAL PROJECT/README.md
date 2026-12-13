@@ -16,8 +16,8 @@
 
 | Nama | NRP | Kontribusi |
 |---|---|---|
-| Mandy Alphafyn Imanuel Tjandra | `5025241173` | **Perlu dikonfirmasi** berdasarkan pekerjaan yang dikerjakan dan riwayat perubahan proyek. |
-| Muhammad Nawfal Alfanni Darussalam | `5025241185` | **Perlu dikonfirmasi** berdasarkan pekerjaan yang dikerjakan dan riwayat perubahan proyek. |
+| Mandy Alphafyn Imanuel Tjandra | `5025241173` | Mode Space Combat: kontrol pesawat dan kamera, sistem senjata dan gelombang musuh, HUD combat, serta pengujian gameplay. |
+| Muhammad Nawfal Alfanni Darussalam | `5025241185` | Mode Orbital Hangar: tata letak dan interaksi objek, pencahayaan Day dan Night, material dan VFX hanggar, serta pengujian eksplorasi. |
 
 ## 2. Konsep dan tema
 
