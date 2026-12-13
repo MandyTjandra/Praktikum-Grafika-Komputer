@@ -93,7 +93,7 @@ Aset prosedural yang tercatat di proyek mencakup model misil, planet, asteroid, 
 | Aset eksternal atau pendukung | Sumber dan lisensi |
 |---|---|
 | **Death Row Spaceship** (`Ship_Enemy.glb`) | blacknibolion. Creative Commons Attribution sesuai halaman model. [Sketchfab](https://sketchfab.com/3d-models/death-row-spaceship-712057c4562d413594beb723f6ec6dd6) |
-| **Star Sparrow Modular Spaceship** (`Ship_Player.glb`) | Ebal Studios menurut draf. Konfirmasi sumber resmi dan izin distribusi file model sebelum memublikasikan repositori. [Halaman aset yang dicatat dalam draf](https://sketchfab.com/3d-models/star-sparrow-modular-spaceship-28806b168f8043bbb5c1c922f98452c9) |
+| **Star Sparrow Modular Spaceship** (`Ship_Player.glb`) | Ebal Studios menurut draf. Konfirmasi sumber resmi dan izin distribusi file model sebelum memublikasikan repositori. [Halaman aset](https://sketchfab.com/3d-models/star-sparrow-modular-spaceship-28806b168f8043bbb5c1c922f98452c9) |
 | **Striker** dan **Executioner** | Draf mencatat keduanya berasal dari paket Quaternius berlisensi CC0. Konfirmasi bahwa kedua model disertakan dalam versi akhir. [Ultimate Spaceships Pack](https://quaternius.com/packs/ultimatespaceships.html) |
 | `Skybox_DeepSpaceNebula.png`, `BGM.mp3`, `Laser.wav`, dan `Die.wav` | Nama pembuat, sumber asli, dan lisensi perlu dilengkapi berdasarkan berkas sumber masing-masing. |
 
