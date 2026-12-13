@@ -8,7 +8,7 @@
 |---|---|
 | Repositori GitHub | [Praktikum Grafika Komputer](https://github.com/MandyTjandra/Praktikum-Grafika-Komputer/blob/main/FINAL%20PROJECT/README.md), tautan dari README praktikum sebelumnya. Konfirmasi lokasi proyek akhir sebelum pengumpulan. |
 | Build yang dapat dijalankan | [Unduh build Aether Wing di Google Drive](https://drive.google.com/drive/folders/15HSQLxL2aw1-IZRu9XgMwnRdm7FoRneR?usp=sharing) |
-| Video demo 3–5 menit | **Perlu dilengkapi** dengan tautan video yang dapat diakses penilai. |
+| Video demo 3–5 menit | taruh link disini |
 
 ## 1. Identitas dan kontribusi kelompok
 
